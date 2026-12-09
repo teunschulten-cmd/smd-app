@@ -30,12 +30,13 @@ I acknowledge the use of Cursor's AI coding agent (https://cursor.com) for labs 
 What I did myself:
 
 - Labs 1 to 5 (checkpoint 1), without the coding agent and with help from ChatGPT and Claude: the first version of the ledger, this README and the roadmap are my own commits.
-- For labs 6 to 11, I wrote every prompt myself, based on each lab's instructions and checklist.
+- For labs 6 to 11, I first tried each lab's tasks myself and brought in the agent when I got stuck or my own attempt did not work.
+- I wrote every prompt myself, based on each lab's instructions and checklist.
 - I decided how to split the work into feature branches and pull requests.
 - I reviewed, ran and tested every change locally on my laptop.
 - When something did not work or did not match the checklist, I rejected it and had the agent correct it before going on.
 
-What the agent did: it wrote the code for labs 6 to 11, made the commits, and opened and merged each pull request once I had approved the change locally.
+What the agent did: it wrote the code that is committed for labs 6 to 11, made the commits, and opened and merged each pull request once I had approved the change locally.
 
 ## Author
 
