@@ -34,6 +34,7 @@ What I did myself:
 - I decided how to split the work into feature branches and pull requests.
 - I reviewed, ran and tested every change locally on my laptop.
 - When something did not work or did not match the checklist, I rejected it and had the agent correct it before going on.
+- Before bringing in the agent, I worked on parts of the labs myself with Claude, and I checked the agent's changes myself against each lab's checklist before approving them.
 
 What the agent did: it wrote the code for labs 6 to 11, made the commits, and opened and merged each pull request once I had approved the change locally.
 
