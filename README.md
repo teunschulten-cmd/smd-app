@@ -37,6 +37,8 @@ What I did myself:
 
 What the agent did: it wrote the code for labs 6 to 11, made the commits, and opened and merged each pull request once I had approved the change locally.
 
+The prompts used include: the text and checklist of each lab, with the request to implement it step by step in a feature branch and open a pull request; and "Review this checkpoint against the lab specs and checklist and list concrete fixes with file and line."
+
 ## Author
 
 teunschulten-cmd
