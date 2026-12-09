@@ -25,7 +25,7 @@ The page is at http://localhost:8080 and the API is at http://localhost:8000. Lo
 
 ## Use of AI
 
-I acknowledge the use of Cursor's AI coding agent (https://cursor.com) for labs 6 to 11 (checkpoints 2 to 4), and of ChatGPT (https://chatgpt.com) and Claude (https://claude.ai) to review those checkpoints against the lab checklists before I submitted them.
+I acknowledge the use of Cursor's AI coding agent (https://cursor.com) for labs 6 to 11 (checkpoints 2 to 4), and of ChatGPT (https://chatgpt.com) and Claude (https://claude.ai) to help me with parts of the labs and to review checkpoints 2 to 4 against the lab checklists before I submitted them.
 
 What I did myself:
 
